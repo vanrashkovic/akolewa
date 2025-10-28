@@ -60,7 +60,7 @@
                            <img src="assets/images/help/grid.png" alt="Image" class="base-img">
                         </div>
                         <div class="vertical-text">
-                           <h5>We Give <span>Donations</span> to Poor People </h5>
+                           <h5>Ensemble <span>Redonnons Espoir Aux </span> Veuves et Orphelins</h5>
                         </div>
                      </div>
                   </div>
@@ -106,15 +106,14 @@ Depuis sa création, l’ONG mène des actions humanitaires dans plusieurs régi
                         </ul>
                      </div>
                      <div class="help__content-cta cta">
-                        <a href="about-us.html" aria-label="more about us" title="about us" class="btn--primary">More
-                           About Us</a>
+                        <a href="about-us.php" aria-label="more about us" title="about us" class="btn--primary">A Propos</a>
                         <div class="contact-btn">
                            <div class="contact-icon">
                               <i class="icon-phone"></i>
                            </div>
                            <div class="contact-content">
                               <p>Phone</p>
-                              <a href="tel:01-793-7938">+236 (456) 896 22</a>
+                              <a href="tel:+225 07 09 21 43 08">+225 07 09 21 43 08</a>
                            </div>
                         </div>
                      </div>
@@ -144,10 +143,9 @@ Depuis sa création, l’ONG mène des actions humanitaires dans plusieurs régi
                         <h2 class="title-animation">Ils Ont Besoins De Nous
                         </h2>
                         <div class="banner__content-cta cta">
-                           <a href="our-causes.html" aria-label="about us" title="about us"
-                              class="btn--tertiary">Discover More <i class="fa-solid fa-arrow-right"></i></a>
-                           <a href="contact-us.html" aria-label="contact us" title="contact us" class="btn--primary">Get
-                              A Quote <i class="fa-solid fa-arrow-right"></i></a>
+                           <a href="our-causes.php" aria-label="about us" title="about us"
+                              class="btn--tertiary">En Savoir Plus <i class="fa-solid fa-arrow-right"></i></a>
+                           <a href="contact-us.php" aria-label="contact us" title="contact us" class="btn--primary">Prendre Contact <i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                      </div>
                   </div>

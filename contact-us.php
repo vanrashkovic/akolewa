@@ -15,8 +15,8 @@
          <div class="container">
             <div class="row">
                <div class="common-banner__content text-center">
-                  <span class="sub-title"><i class="icon-donation"></i>Start donating poor people</span>
-                  <h2 class="title-animation">Contact Us</h2>
+                  <span class="sub-title"><i class="icon-donation"></i>Ensemble Redonnons Espoir Aux Veuves et Orphelins</span>
+                  <h2 class="title-animation">Coordonnées</h2>
                </div>
             </div>
          </div>
@@ -52,8 +52,7 @@ Laissez-nous un message, notre équipe vous répondra avec plaisir.
                            <div class="content">
                               <h6>Location</h6>
                               <p><a href="https://maps.app.goo.gl/Gr9pTNqz5FRNrjQw8" target="_blank">
-                                    55 Main street, 2nd block,
-                                    Melbourne, Australia
+                                    Abidjan,Yopougon Toit Rouge
                                  </a>
                               </p>
                            </div>
@@ -64,8 +63,8 @@ Laissez-nous un message, notre équipe vous répondra avec plaisir.
                            </div>
                            <div class="content">
                               <h6>Phone</h6>
-                              <p><a href="tel:2305-587-3407">+1 (368) 567 89 54 </a></p>
-                              <p><a href="tel:2305-587-3407">+236 (456) 896 22</a></p>
+                              <p><a href="tel:+225 07 09 21 43 08">+225 07 09 21 43 08</a></p>
+                            
                            </div>
                         </div>
                         <div class="contact-main__single">
@@ -74,8 +73,8 @@ Laissez-nous un message, notre équipe vous répondra avec plaisir.
                            </div>
                            <div class="content">
                               <h6>Email</h6>
-                              <p><a href="mailto:support@example.com">example@email.com</a></p>
-                              <p><a href="mailto:support@example.com">charifund@email.com</a></p>
+                              <p><a href="mailto:ngo.akolewa@gmail.com">ngo.akolewa@gmail.com</a></p>
+                            
                            </div>
                         </div>
                         <div class="contact-main__single">
@@ -85,7 +84,7 @@ Laissez-nous un message, notre équipe vous répondra avec plaisir.
                            <div class="content">
                               <h6>Social</h6>
                               <div class="social">
-                                 <a href="https://www.facebook.com/" target="_blank" aria-label="share us on facebook"
+                                 <a href="https://www.facebook.com/profile.php?id=61561207732674" target="_blank" aria-label="share us on facebook"
                                     title="facebook">
                                     <i class="fa-brands fa-facebook-f"></i>
                                  </a>
@@ -114,8 +113,8 @@ Laissez-nous un message, notre équipe vous répondra avec plaisir.
                   <div class="contact__form volunteer__form checkout__form" data-aos="fade-up" data-aos-duration="1000"
                      data-aos-delay="100">
                      <div class="volunteer__form-content">
-                        <h4 class="title-animation">Fill Up The Form</h4>
-                        <p>Your email address will not be published. Required fields are marked *</p>
+                        <h4 class="title-animation">La justice et la solidarité guident chaque action.</h4>
+                        <p>Ensemble Redonnons Espoir Aux Veuves et Orphelins *</p>
                      </div>
                      <div class="">
                         <img src="assets/images/faq/thumb-lg.jpeg" alt="">

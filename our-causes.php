@@ -14,8 +14,8 @@
          <div class="container">
             <div class="row">
                <div class="common-banner__content text-center">
-                  <span class="sub-title"><i class="icon-donation"></i>Start donating poor people</span>
-                  <h2 class="title-animation">Our Causes</h2>
+                  <span class="sub-title"><i class="icon-donation"></i>Ensemble Redonnons Espoir Aux Veuves et Orphelins</span>
+                  <h2 class="title-animation">Nos Projets</h2>
                </div>
             </div>
          </div>
@@ -36,10 +36,10 @@
             <div class="row justify-content-center">
                <div class="col-12 col-md-8 col-xl-7">
                   <div class="section__header mb-60 text-center" data-aos="fade-up" data-aos-duration="1000">
-                     <span class="sub-title"><i class="icon-donation"></i>Start donating poor
-                        people</span>
-                     <h2 class="title-animation">Be the reason of someone
-                        <span>smiles</span> Causes
+                     <span class="sub-title"><i class="icon-donation"></i>Decouvrir Nos
+                        Différents Projets</span>
+                     <h2 class="title-animation">La justice et la solidarité <span>guident</span> chaque action.
+                        
                      </h2>
                   </div>
                </div>
@@ -53,11 +53,11 @@
                               <img src="assets/images/cause/one.png" alt="Image">
                            </a>
                            <div class="tag">
-                              <a href="our-causes.html">Health</a>
+                              <a href="our-causes.html">Santé</a>
                            </div>
                         </div>
                         <div class="content">
-                           <h6><a href="cause-details.html">Children we work with</a></h6>
+                           <h6><a href="cause-details.html">Ils Ont Besoins de Nous</a></h6>
                            <p>Lorem ipsum dolor sit amet, consete
                               sadipscing elitr, sed diam nonum
                            </p>
@@ -446,16 +446,13 @@
                <div class="col-12 col-lg-7">
                   <div class="cta__section__content">
                      <div class="section__content text-center" data-aos="fade-up" data-aos-duration="1000">
-                        <span class="sub-title"><i class="icon-donation"></i>Start donating poor
-                           people</span>
-                        <h2 class="title-animation">children need your help
-                           by donating today
+                        <span class="sub-title"><i class="icon-donation"></i>Chacune de nos actions comptent</span>
+                        <h2 class="title-animation">Ils Ont Bésoins de Nous
                         </h2>
                         <div class="banner__content-cta cta">
-                           <a href="our-causes.html" aria-label="about us" title="about us"
-                              class="btn--tertiary">Discover More <i class="fa-solid fa-arrow-right"></i></a>
-                           <a href="contact-us.html" aria-label="contact us" title="contact us" class="btn--primary">Get
-                              A Quote <i class="fa-solid fa-arrow-right"></i></a>
+                           <a href="donate-us.php" aria-label="about us" title="about us"
+                              class="btn--tertiary">Faire Un Don <i class="fa-solid fa-arrow-right"></i></a>
+                           <a href="contact-us.php" aria-label="contact us" title="contact us" class="btn--primary">Prendre Contact <i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                      </div>
                   </div>

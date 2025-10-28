@@ -13,8 +13,8 @@
          <div class="container">
             <div class="row">
                <div class="common-banner__content text-center">
-                  <span class="sub-title"><i class="icon-donation"></i>Start donating poor people</span>
-                  <h2 class="title-animation">Latest News</h2>
+                  <span class="sub-title"><i class="icon-donation"></i>Ensemble Redonnons Espoir Aux Veuves et Orphelins</span>
+                  <h2 class="title-animation">Nos Blogs</h2>
                </div>
             </div>
          </div>

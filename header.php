@@ -1,7 +1,7 @@
       <!-- ==== preloader start ==== -->
       <div class="preloader">
          <i class="icon-donation"></i>
-         <p>CHARIFUND</p>
+         <p>AKOLEWA</p>
       </div>
       <!-- ==== / preloader end ==== -->
       <!-- ==== topbar start ==== -->
@@ -14,11 +14,10 @@
                         <div class="col-12 col-lg-6 col-xxl-4">
                            <div class="topbar__list-wrapper">
                               <ul class="topbar__list">
-                                 <li><a href="mailto:support@example.com"><i
-                                          class="fa-regular fa-envelope"></i>support@example.com</a>
+                                 <li><a href="mailto:ngo.akolewa@gmail.com"><i
+                                          class="fa-regular fa-envelope"></i>ngo.akolewa@gmail.com</a>
                                  </li>
-                                 <li><a href="tel:2305-587-3407"><i class="fa-solid fa-phone"></i>+2(305)
-                                       587-3407</a>
+                                 <li><a href="tel:+225 07 09 21 43 08"><i class="fa-solid fa-phone"></i>+225 07 09 21 43 08</a>
                                  </li>
                               </ul>
                            </div>
@@ -32,14 +31,14 @@
                         </div>
                         <div class="col-12 col-lg-6 col-xxl-4">
                            <div class="topbar__items justify-content-end">
-                              <div class="select-currency">
+                              <!--<div class="select-currency">
                                  <select name="currency" class="currency-select select">
                                     <option value="usd">USD</option>
                                     <option value="gbp">GBP</option>
                                     <option value="aud">AUD</option>
                                     <option value="euro">Euro</option>
                                  </select>
-                              </div>
+                              </div>-->
                               <div class="select-country">
                                  <select name="country" class="country-select select">
                                     <option data-flag="fi-gb-eng">English</option>
@@ -49,7 +48,7 @@
                                  </select>
                               </div>
                               <div class="social">
-                                 <a href="https://www.facebook.com/" target="_blank" aria-label="share us on facebook"
+                                 <a href="https://www.facebook.com/profile.php?id=61561207732674" target="_blank" aria-label="share us on facebook"
                                     title="facebook">
                                     <i class="fa-brands fa-facebook-f"></i>
                                  </a>

@@ -5,7 +5,7 @@
                <div class="col-12 col-lg-3">
                   <div class="footer-three__logo" data-aos="fade-up" data-aos-duration="1000">
                      <a href="index.html">
-                        <img src="assets/images/logo-light.png" alt="Image">
+                        <img src="assets/images/logo.jpeg" alt="Image" style="height: 120px;width: auto;">
                      </a>
                   </div>
                </div>
@@ -19,7 +19,7 @@
                         </ul>
                      </div>
                      <div class="social">
-                        <a href="https://www.facebook.com/" target="_blank" aria-label="share us on facebook"
+                        <a href="https://www.facebook.com/profile.php?id=61561207732674" target="_blank" aria-label="share us on facebook"
                            title="facebook">
                            <i class="fa-brands fa-facebook-f"></i>
                         </a>
@@ -44,13 +44,13 @@
                <div class="col-12 col-md-6 col-xl-3">
                   <div class="footer-three__widget" data-aos="fade-up" data-aos-duration="1000">
                      <div class="footer-two__widget-intro">
-                        <h5>About Us</h5>
+                        <h5>AKOLEWA</h5>
                      </div>
                      <div class="footer-three__widget-single">
-                        <p>We believe it has the power to do amazing things together.</p>
-                        <p><a href="mailto:support@example.com">example@email.com</a></p>
+                        <p>La justice et la solidarité guident chaque action.</p>
+                        <p><a href="mailto:ngo.akolewa@gmail.com">ngo.akolewa@gmail.com</a></p>
                      </div>
-                     <div class="footer-three__widget-alt">
+                     <!--<div class="footer-three__widget-alt">
                         <div class="footer-two__widget-intro">
                            <h6 class="title-animation">Opening Hours</h6>
                         </div>
@@ -59,13 +59,13 @@
                            </p>
                            <p>Monday to Friday</p>
                         </div>
-                     </div>
+                     </div>-->
                   </div>
                </div>
                <div class="col-12 col-md-6 col-xl-3">
                   <div class="footer-three__widget" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
                      <div class="footer-two__widget-intro">
-                        <h5>Latest Post</h5>
+                        <h5>Dernières Infos</h5>
                      </div>
                      <div class="footer-three__widget-content">
                         <div class="footer-three__widget-news">
@@ -101,7 +101,7 @@
                   <div class="footer-three__widget footer-three__widget-alter" data-aos="fade-up"
                      data-aos-duration="1000" data-aos-delay="400">
                      <div class="footer-two__widget-intro">
-                        <h5>Get In Touch</h5>
+                        <h5>Coordonnées</h5>
                      </div>
                      <div class="footer-three__widget-content">
                         <div class="single-address">
@@ -109,10 +109,8 @@
                               <i class="fa-solid fa-location-dot"></i>
                            </div>
                            <div class="content">
-                              <p>Address</p>
-                              <p><a href="https://maps.app.goo.gl/Gr9pTNqz5FRNrjQw8" target="_blank">244,
-                                    First Floor, 11 St Roots
-                                    Terrace, Los Angeles</a>
+                              <p>Addresse</p>
+                              <p><a href="https://maps.app.goo.gl/Gr9pTNqz5FRNrjQw8" target="_blank">Abidjan,Yopougon Toit Rouge</a>
                               </p>
                            </div>
                         </div>
@@ -122,7 +120,7 @@
                            </div>
                            <div class="content">
                               <p>Phone</p>
-                              <p><a href="tel:2305-587-3407">+088 (246) 642-27-10</a></p>
+                              <p><a href="tel:+225 0709214308">+225 07 09 21 43 08</a></p>
                            </div>
                         </div>
                         <div class="single-address">
@@ -131,7 +129,7 @@
                            </div>
                            <div class="content">
                               <p>Email</p>
-                              <p><a href="mailto:support@example.com">example@email.com</a></p>
+                              <p><a href="mailto:ngo.akolewa@gmail.com">ngo.akolewa@gmail.com</a></p>
                            </div>
                         </div>
                      </div>
@@ -144,7 +142,7 @@
                         <h5>Newsletter</h5>
                      </div>
                      <div class="footer-three__widget-content">
-                        <p>Indignation and dislike men who are so beguiled and demoralized by</p>
+                        <p>Je Reste Informé des Dernières Nouvelles</p>
                         <form action="#" method="post">
                            <div class="input-icon">
                               <input type="email" required name="subscribe-email" id="subscribeEmail"
@@ -156,8 +154,8 @@
                            <div class="footer__newsletter-check">
                               <div class="form-group">
                                  <input type="checkbox" id="acceptPolicy">
-                                 <label for="acceptPolicy">I agree all your <a href="terms-conditions.html">Terms</a> &
-                                    <a href="privacy-policy.html">Policies</a></label>
+                                 <label for="acceptPolicy">Je suis d'accord avec les <a href="terms-conditions.html">Termes</a> &
+                                    <a href="privacy-policy.html">Politiques de Confidentialités</a></label>
                               </div>
                            </div>
                         </form>

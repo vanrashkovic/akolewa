@@ -32,10 +32,10 @@
                                  Parce qu’aimer, c’est agir. Soutenons les plus fragiles pour bâtir un monde plus juste.
                               </p>
                               <div class="banner__content-cta cta">
-                                 <a href="our-causes.html" aria-label="about us" title="about us"
-                                    class="btn--tertiary">Discover More <i class="fa-solid fa-arrow-right"></i></a>
-                                 <a href="contact-us.html" aria-label="contact us" title="contact us"
-                                    class="btn--primary">Get A Quote <i class="fa-solid fa-arrow-right"></i></a>
+                                 <a href="about-us.php" aria-label="about us" title="about us"
+                                    class="btn--tertiary">A Propos <i class="fa-solid fa-arrow-right"></i></a>
+                                 <a href="contact-us.php" aria-label="contact us" title="contact us"
+                                    class="btn--primary">Prendre Contact <i class="fa-solid fa-arrow-right"></i></a>
                               </div>
                            </div>
                         </div>
@@ -50,10 +50,10 @@
                                  reconstruire et de rêver à nouveau.
                               </p>
                               <div class="banner__content-cta cta">
-                                 <a href="our-causes.html" aria-label="about us" title="about us"
-                                    class="btn--tertiary">Discover More <i class="fa-solid fa-arrow-right"></i></a>
-                                 <a href="contact-us.html" aria-label="contact us" title="contact us"
-                                    class="btn--primary">Get A Quote <i class="fa-solid fa-arrow-right"></i></a>
+                                 <a href="about-us.php" aria-label="about us" title="about us"
+                                    class="btn--tertiary">A Propos <i class="fa-solid fa-arrow-right"></i></a>
+                                 <a href="contact-us.php" aria-label="contact us" title="contact us"
+                                    class="btn--primary">Prendre Contact <i class="fa-solid fa-arrow-right"></i></a>
                               </div>
                            </div>
                         </div>
@@ -70,10 +70,10 @@
                                  explorer of the truth the master-builder.
                               </p>
                               <div class="banner__content-cta cta">
-                                 <a href="our-causes.html" aria-label="about us" title="about us"
-                                    class="btn--tertiary">Discover More <i class="fa-solid fa-arrow-right"></i></a>
-                                 <a href="contact-us.html" aria-label="contact us" title="contact us"
-                                    class="btn--primary">Get A Quote <i class="fa-solid fa-arrow-right"></i></a>
+                                 <a href="about-us.php" aria-label="about us" title="about us"
+                                    class="btn--tertiary">A Propos <i class="fa-solid fa-arrow-right"></i></a>
+                                 <a href="contact-us.php" aria-label="contact us" title="contact us"
+                                    class="btn--primary">Prendre Contact <i class="fa-solid fa-arrow-right"></i></a>
                               </div>
                            </div>
                         </div>-->
@@ -340,7 +340,7 @@
                                           <img src="assets/images/cause/one.png" alt="Image">
                                        </a>
                                        <div class="tag">
-                                          <a href="our-causes.html">En Cours</a>
+                                          <a href="our-causes.php">En Cours</a>
                                        </div>
                                     </div>
                                     <div class="content">
@@ -384,7 +384,7 @@
                                           <img src="assets/images/cause/two.png" alt="Image">
                                        </a>
                                        <div class="tag">
-                                          <a href="our-causes.html">Réalisé</a>
+                                          <a href="our-causes.php">Réalisé</a>
                                        </div>
                                     </div>
                                     <div class="content">
@@ -428,7 +428,7 @@
                                           <img src="assets/images/cause/three.png" alt="Image">
                                        </a>
                                        <div class="tag">
-                                          <a href="our-causes.html">A Venir</a>
+                                          <a href="our-causes.php">A Venir</a>
                                        </div>
                                     </div>
                                     <div class="content">
@@ -472,7 +472,7 @@
                                           <img src="assets/images/cause/four.png" alt="Image">
                                        </a>
                                        <div class="tag">
-                                          <a href="our-causes.html">En Cours</a>
+                                          <a href="our-causes.php">En Cours</a>
                                        </div>
                                     </div>
                                     <div class="content">
@@ -516,7 +516,7 @@
                                           <img src="assets/images/cause/one.png" alt="Image">
                                        </a>
                                        <div class="tag">
-                                          <a href="our-causes.html">Réalisés</a>
+                                          <a href="our-causes.php">Réalisés</a>
                                        </div>
                                     </div>
                                     <div class="content">
@@ -560,7 +560,7 @@
                                           <img src="assets/images/cause/two.png" alt="Image">
                                        </a>
                                        <div class="tag">
-                                          <a href="our-causes.html">En Cours</a>
+                                          <a href="our-causes.php">En Cours</a>
                                        </div>
                                     </div>
                                     <div class="content">
@@ -604,7 +604,7 @@
                                           <img src="assets/images/cause/three.png" alt="Image">
                                        </a>
                                        <div class="tag">
-                                          <a href="our-causes.html">En Cours</a>
+                                          <a href="our-causes.php">En Cours</a>
                                        </div>
                                     </div>
                                     <div class="content">
@@ -648,7 +648,7 @@
                                           <img src="assets/images/cause/four.png" alt="Image">
                                        </a>
                                        <div class="tag">
-                                          <a href="our-causes.html">A Vénir</a>
+                                          <a href="our-causes.php">A Vénir</a>
                                        </div>
                                     </div>
                                     <div class="content">
@@ -1177,7 +1177,7 @@
             <div class="row">
                <div class="col-12">
                   <div class="section__cta cta text-center">
-                     <a href="events.html" aria-label="our events" title="our events" class="btn--primary">Voir Plus
+                     <a href="blog-list.php" aria-label="our events" title="our events" class="btn--primary">Voir Plus
                          <i class="fa-solid fa-arrow-right"></i></a>
                   </div>
                </div>

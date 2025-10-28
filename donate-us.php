@@ -22,7 +22,7 @@
             <div class="row">
                <div class="common-banner__content text-center">
                   <span class="sub-title"><i class="icon-donation"></i>Start donating poor people</span>
-                  <h2 class="title-animation">Donate Us</h2>
+                  <h2 class="title-animation">Faire un Don</h2>
                </div>
             </div>
          </div>
